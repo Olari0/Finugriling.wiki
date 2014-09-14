@@ -13,26 +13,26 @@ through a web-based reference management system.
 Aim is to have two bibliographic databases of Finno-Ugric linguistics and culture. The Institute of Estonian and General Linguistics would like to take over the two databases and make them accessible through a web-based reference management system. 
 
 ## Must have features that are expected from the system are:
--The data should be converted to a MySQL database
--Basic and advanced search options and browsing of the entries
--Options to export references in RIS and BibTex formats
--Possibility to translate the user interface (Estonian & English)
--User based access. Some would have more access than others. Ability to log in as well. 
--The data has to be in UTF-8 because russian references are also used.
--Must be usable with different web browsers
+* The data should be converted to a MySQL database
+* Basic and advanced search options and browsing of the entries
+* Options to export references in RIS and BibTex formats
+* Possibility to translate the user interface (Estonian & English)
+* User based access. Some would have more access than others. Ability to log in as well. 
+* The data has to be in UTF-8 because russian references are also used.
+* Must be usable with different web browsers
 
 ## Good to have but not needed
--If there is a reference then it would be possible to add .pdf of the work to the reference as well
--Ability to bookmark certain references that are used more often
+* If there is a reference then it would be possible to add .pdf of the work to the reference as well
+* Ability to bookmark certain references that are used more often
 
 ## Roles in project:
-Olari Koppel
-Tormi Talv
-Tauri Sauman
-Silver Mazko
+* Olari Koppel
+* Tormi Talv
+* Tauri Sauman
+* Silver Mazko
 
 ## Communication means:
--Agreed to use e-mail or skype depening on the urgency. We will also be giving updates to the customer using the same method. If needed will meet with him as well.
+Agreed to use e-mail or skype depening on the urgency. We will also be giving updates to the customer using the same method. If needed will meet with him as well.
 
 ## Work process:
 Will use facebook chat, skype, github to coordinate the work process. Will divide labor with tasks and do regular check ups in group chats.
