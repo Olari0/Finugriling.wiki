@@ -2,5 +2,7 @@
 
 [Project plan](https://github.com/Olari0/Finugriling/wiki/Project-plan)
 
+[Functional requirements](https://github.com/Olari0/Finugriling/wiki/Functional-requirements)
+
 
 
