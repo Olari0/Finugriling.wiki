@@ -1,0 +1,1 @@
+Aim is to have two bibliographic databases of Finno-Ugric linguistics and culture. The Institute of Estonian and General Linguistics would like to take over the two databases and make them accessible through a web-based reference management system. 
