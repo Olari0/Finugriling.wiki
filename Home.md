@@ -4,5 +4,7 @@
 
 [Functional requirements](https://github.com/Olari0/Finugriling/wiki/Functional-requirements)
 
+[Non-functional requirements](https://github.com/Olari0/Finugriling/wiki/Non-functional-requirements)
+
 
 
