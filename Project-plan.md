@@ -1,4 +1,4 @@
-Project plan
+## Project plan
 
 ## Roles in project:
 * Olari Koppel - project manager, tester, administrative tasks (github wiki) 
