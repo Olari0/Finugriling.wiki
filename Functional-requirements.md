@@ -9,7 +9,7 @@ The completed solution would have the following:
 * Ability to identify the user. Users have to have an ability to create an account and log in.
 * Ability to edit,delete,import,export references.
 * Ability to use basic and advanced search options and browsing of the entries.
-* Options to export references in RIS.
-* Options to export references in BibTex formats.
+* Options to import/export references in RIS.
+* Options to import/export references in BibTex formats.
 * Possibility to translate the user interface to Estonian & English.
 * Ability to bookmark certain references
