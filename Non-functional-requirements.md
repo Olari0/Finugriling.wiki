@@ -11,8 +11,8 @@ Non-functional requirements:
 * Importing a RIS file won't take longer than 3 seconds
 
 Technologies:
-* Database: SQL
-* Programming language: 
+* Database: MySQL
+* Programming language: PHP
 * CVS: Github
-* Server:
+* Server: Tomcat, Amazon EC2
 * Front-End: HTML 5, CSS3
