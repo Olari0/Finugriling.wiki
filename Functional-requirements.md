@@ -2,9 +2,13 @@ The aim of this project is to have a web-based reference management system for m
 
 Currently there are two databases:
 1) BSU is a bibliography database that was created in 1990s, originally as a stand-alone DOS program. The database contains about 75000 entries. 
-2) URBIS is database created at the Library of the University of Tartu(http://www.utlib.ee/ee/kataloogid/biblioserver), containing about 13 000 entries. The software that was used to create URBIS is out-dated, the library wishes to close the server and to get rid of the database. The Institute of Estonian and General Linguistics would like to take over the two databases and make them accessible through a web-based reference management system.
+2) URBIS is database created at the Library of the University of Tartu(http://www.utlib.ee/ee/kataloogid/biblioserver), containing about 13 000 entries. The software that was used to create URBIS is out-dated, the library wishes to close the server and to get rid of the database. 
 
-The completed solution would have the following:
+The Institute of Estonian and General Linguistics would like to take over the two databases and make them accessible through a web-based reference management system.
+
+The databases are being mainly used by linguistics to search for references, add references or do research on references. The databases contain information about the authors, detailed information about the books where the references are used and also the ability to easily search for references in the vast database. 
+
+The completed solution would be one database that would have the following:
 
 * Ability to identify the user. Users have to have an ability to create an account and log in.
 * Ability to edit,delete,import,export references.
