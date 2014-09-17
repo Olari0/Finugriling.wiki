@@ -17,3 +17,5 @@ The completed solution would be one database that would have the following:
 * Options to import/export references in BibTex formats.
 * User interface available in Estonian & English.
 * Ability to bookmark certain references
+* The application has to be usable with all most commonly used web browsers (IE 10,11, Chrome 37, Firefox 32) 
+* System supports UTF-8 because cyrillic symbols are also used by the system 
