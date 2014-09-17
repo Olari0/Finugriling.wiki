@@ -1,6 +1,5 @@
 Non-functional requirements:
 
-* The system is usable 99% of the time.
 * Using search by users won't cause any delays for other users in the system.
 * System can handle 90 000 records.
 * Ability to import/export Ris and bibtex formats
