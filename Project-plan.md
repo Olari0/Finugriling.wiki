@@ -6,7 +6,9 @@
 
 ### Communication means:
 
-Agreed to use e-mail or skype depending on the urgency. We will also be giving updates to the customer using the same method. If needed will meet with him as well. Also use skype/facebook chat to discuss items inside the group.
+Use e-mail or skype with the client depending on the urgency. We will also be giving updates to the customer using the same method. If needed will meet with him as well.
+
+Use skype/facebook chat to discuss items inside the group.
 
 ### Work process:
 
