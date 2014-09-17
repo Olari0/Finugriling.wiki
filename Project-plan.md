@@ -1,8 +1,8 @@
 ### Roles in project:
 * Olari Koppel - project manager, tester, administrative tasks (github wiki) 
-* Tormi Talv
-* Tauri Sauman
-* Silver Mazko
+* Tormi Talv - Back end
+* Tauri Sauman - 
+* Silver Mazko - Front end
 
 ### Communication means:
 
