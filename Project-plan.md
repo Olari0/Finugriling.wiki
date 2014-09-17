@@ -31,3 +31,7 @@ Use skype/facebook chat to discuss items inside the group.
 * Set up the new/current system so all team members can access and edit it
 
 
+2nd iteration
+
+    At least tasks deliverable during the second iterations must be detailed in project plan. Further iterations might not be clear enough to break them down to tasks according to your current knowledge about requirements.
+    The tasks in the second iteration are defined at the proper level of granularity (90% of tasks take less than 16 hours, no task is larger than 40 hours). 
