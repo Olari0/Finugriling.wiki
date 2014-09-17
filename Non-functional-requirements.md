@@ -23,6 +23,8 @@ To ensure they are measurable: Make it clear when the operation is completed to 
 * Optimized so it gets at least a score of 85% on Google Page Speed
 * System can handle 100 000 records.
 
+
+
 Technologies:
 * Database: MySQL
 * Programming language: PHP
