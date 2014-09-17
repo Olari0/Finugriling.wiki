@@ -14,8 +14,11 @@ Use skype/facebook chat to discuss items inside the group.
 
 * After meeting with the customer we figured out what the current system does and what is wanted from the new/improved system.
 * We will add assignments to github and in meetings we will divide them amongst team members. 
-* Should we encounter any questions where customer input is required we will contact him via email or skype.
-* A task is done when we have managed to solve the issue to an extent that is required from us by course iterations and the deadlines set for them. 
+* No code reviews from fellow members unless explicity asked to.
+* Tests will be written by the team member assigned to be the tester.
+* Should we encounter any questions where customer input is required we will contact him via email or skype. Will meet biweekly to gather feedback unless there haven't been any significant enough changes.
+* Feature/program is ready for the customer to review when most of the required functions are completed and it can be used or set up easily by the customer.
+* A task is done when we have managed to solve the issue to an extent that is required from us by course iterations, the customer and the deadlines set for them. 
 
 ### Milestones:
 
