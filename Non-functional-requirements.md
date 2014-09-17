@@ -13,7 +13,7 @@ To ensure they are measurable: after the software is finished, all of the text t
 * Importing a RIS file won't take longer than 5 seconds in 90% of cases
 * Logging in doesn't take longer than 2 seconds in 99% of cases
 
-How to test: Time hundreds of afore-mentioned operations, gather the data and check whether the results match up to the requirements.
+How to test: Time hundreds of aforementioned operations, gather the data and check whether the results match up to the requirements.
 
 To ensure they are measurable: Make it clear when the operation is completed to make it possible to time how long it takes to complete it.
 
