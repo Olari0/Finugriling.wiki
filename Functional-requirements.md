@@ -15,5 +15,5 @@ The completed solution would be one database that would have the following:
 * Ability to use basic and advanced search options and browsing of the entries.
 * Options to import/export references in RIS.
 * Options to import/export references in BibTex formats.
-* Possibility to translate the user interface to Estonian & English.
+* User interface available in Estonian & English.
 * Ability to bookmark certain references
