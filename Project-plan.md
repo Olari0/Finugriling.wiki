@@ -26,6 +26,8 @@ Use skype/facebook chat to discuss items inside the group.
 
 * There is clarity as to what expectations the customer has
 * Roles in the group have been divided
-* It is clear if we will try to repair the existing Aigaion system or not
+* It is clear if we will try to repair the existing system (Aigaion) or not
 * If Aigaion system will not be used then it will be clear what alternative approach will be used
+* Set up the new/current system so all team members can access and edit it
+
 
