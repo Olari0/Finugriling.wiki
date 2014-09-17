@@ -27,7 +27,7 @@ To ensure they are measurable: Make it clear when the operation is completed to 
 
 Technologies:
 * Database: MySQL
-* Programming language: PHP
+* Back-end language: PHP
 * CVS: Github
 * Server: Tomcat, Amazon EC2
-* Front-End: HTML 5, CSS3
+* Front-End: HTML 5, CSS3, Javascript, Jquery
