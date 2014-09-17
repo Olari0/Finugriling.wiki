@@ -1,5 +1,3 @@
-Non-functional requirements:
-
 **Usability req-s**
 
 • Localisation into Estonian and English.
