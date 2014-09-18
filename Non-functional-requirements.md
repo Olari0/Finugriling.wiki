@@ -30,6 +30,7 @@ How to test: Time length for operations at a lower amount of records, compare op
 Technologies:
 * Database: MySQL
 * Back-end language: PHP
-* CVS: Github
-* Server: Tomcat, Amazon EC2
+* Version control: Git
+* Version control hosting: GitHub
+* Server software: Apache2
 * Front-End: HTML 5, CSS3, Javascript, Jquery
