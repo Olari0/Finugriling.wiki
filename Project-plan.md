@@ -1,12 +1,12 @@
 ### Roles in project:
 * Olari Koppel - project manager, tester, administrative tasks (github wiki) 
 * Tormi Talv - Back end
-* Tauri Sauman - 
+* Tauri Sauman - Back end
 * Silver Mazko - Front end
 
 ### Communication means:
 
-Use e-mail or skype with the client depending on the urgency. We will also be giving updates to the customer using the same method. If needed will meet with him as well.
+Use e-mail or skype with the client depending on the urgency. We will also be giving updates to the customer using the same method. If needed will meet with him as well. Customer has access to our wiki
 
 Use skype/facebook chat to discuss items inside the group.
 
@@ -33,6 +33,7 @@ Use skype/facebook chat to discuss items inside the group.
 
 2nd iteration
 
-At least tasks deliverable during the second iterations must be detailed in project plan. Further iterations might not be clear enough to break them down to tasks according to your current knowledge about requirements.
-
-The tasks in the second iteration are defined at the proper level of granularity (90% of tasks take less than 16 hours, no task is larger than 40 hours). 
+* Implemented architecture for easier webapp translation
+* Working Bibtex import
+* Working user management system
+* Basic search implemented
