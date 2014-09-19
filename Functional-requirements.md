@@ -14,16 +14,15 @@ At least two of the functional requirements are detailed in the selected format 
 
 * Ability to identify the user. Users have to have an ability to create an account and log in. [Issue](https://github.com/Olari0/Finugriling/issues/5)
 * Ability to edit,delete,import,export references. [Issue](https://github.com/Olari0/Finugriling/issues/6)
-* Ability to use basic and advanced search options and browsing of the entries.
-* Options to import/export references in RIS.
-* Options to import/export references in BibTex formats.
-* User interface available in Estonian & English.
-* Ability to bookmark certain references
+* Ability to use basic and advanced search options and browsing of the entries. [Issue](https://github.com/Olari0/Finugriling/issues/7)
+* Options to import/export references in RIS. [Issue](https://github.com/Olari0/Finugriling/issues/9)
+* Options to import/export references in BibTex formats. [Issue](https://github.com/Olari0/Finugriling/issues/11)
+* User interface available in Estonian & English. [Issue](https://github.com/Olari0/Finugriling/issues/13)
+* Ability to bookmark certain references [Issue](https://github.com/Olari0/Finugriling/issues/14)
+* Different levels of users should have different access rights to information and functionality. [Issue](https://github.com/Olari0/Finugriling/issues/5)
+* Must be possible to grant and remove user rights (account management) [Issue](https://github.com/Olari0/Finugriling/issues/5)
 * The application has to be usable with all most commonly used web browsers (IE 10,11, Chrome 37, Firefox 32) 
 * System supports UTF-8 because cyrillic symbols are also used by the system 
 * Use MySql for database management
-* Different levels of users should have different access rights to information and functionality.
-* All the features of the interface must be usable
 * The design of the interface should be uniform on all devices
-* Must be possible to grant and remove user rights (account management)
 
