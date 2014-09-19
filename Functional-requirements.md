@@ -12,9 +12,9 @@ The completed solution would be one database that would have the following:
 
 At least two of the functional requirements are detailed in the selected format (use case, specification,wireframes, ...). Links between detailed requirements and tasks in issue tracker are present. 
 
-* Ability to identify the user. Users have to have an ability to create an account and log in. [Issue](https://github.com/Olari0/Finugriling/issues/5)
+* Ability to identify the user. Users have to have an ability to create an account and log in. [Issue](https://github.com/Olari0/Finugriling/issues/5) [Use case](https://docs.google.com/document/d/1vq4acCyAZvr9JePcJinkQ289HZDcBvchWeZ2K-0kwbg/)
+* Ability to use basic and advanced search options and browsing of the entries. [Issue](https://github.com/Olari0/Finugriling/issues/7) [Use case](https://docs.google.com/document/d/1JuPhN3oSa_d-SUlTOM25YHH4pgnrhLWt0-YSJECPc7A/)
 * Ability to edit,delete,import,export references. [Issue](https://github.com/Olari0/Finugriling/issues/6)
-* Ability to use basic and advanced search options and browsing of the entries. [Issue](https://github.com/Olari0/Finugriling/issues/7)
 * Options to import/export references in RIS. [Issue](https://github.com/Olari0/Finugriling/issues/9)
 * Options to import/export references in BibTex formats. [Issue](https://github.com/Olari0/Finugriling/issues/11)
 * User interface available in Estonian & English. [Issue](https://github.com/Olari0/Finugriling/issues/13)
