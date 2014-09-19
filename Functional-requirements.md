@@ -22,12 +22,8 @@ At least two of the functional requirements are detailed in the selected format 
 * The application has to be usable with all most commonly used web browsers (IE 10,11, Chrome 37, Firefox 32) 
 * System supports UTF-8 because cyrillic symbols are also used by the system 
 * Use MySql for database management
-
-*Different levels of users should have different access rights to information and functionality.
-
-*All the features of the interface must be usable
-
-*The design of the interface should be uniform on all devices
-
-*Must be possible to grant and remove user rights (account management)
+* Different levels of users should have different access rights to information and functionality.
+* All the features of the interface must be usable
+* The design of the interface should be uniform on all devices
+* Must be possible to grant and remove user rights (account management)
 
