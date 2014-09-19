@@ -17,15 +17,13 @@ How to test: Time hundreds of aforementioned operations, gather the data and che
 
 To ensure they are measurable: Make it clear when the operation is completed to make it possible to time how long it takes to complete it.
 
-* Using search by users won't cause any delays for other users in the system.
-* Importing references doesn't cause any delays for other users.
-* Optimized so it gets at least a score of 85% on Google Page Speed
-
 * System can handle 100 000 records without slowing down the home page loading, searching and importing.
 
 How to test: Time length for operations at a lower amount of records, compare operation time to when database is fully imported.
 
-
+* Using search by users won't cause any delays for other users in the system.
+* Importing references doesn't cause any delays for other users.
+* Optimized so it gets at least a score of 85% on Google Page Speed
 
 Technologies:
 * Database: MySQL
