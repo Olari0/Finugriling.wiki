@@ -12,8 +12,8 @@ The completed solution would be one database that would have the following:
 
 At least two of the functional requirements are detailed in the selected format (use case, specification,wireframes, ...). Links between detailed requirements and tasks in issue tracker are present. 
 
-* Ability to identify the user. Users have to have an ability to create an account and log in.
-* Ability to edit,delete,import,export references.
+* Ability to identify the user. Users have to have an ability to create an account and log in. [Issue](https://github.com/Olari0/Finugriling/issues/5)
+* Ability to edit,delete,import,export references. [Issue](https://github.com/Olari0/Finugriling/issues/6)
 * Ability to use basic and advanced search options and browsing of the entries.
 * Options to import/export references in RIS.
 * Options to import/export references in BibTex formats.
