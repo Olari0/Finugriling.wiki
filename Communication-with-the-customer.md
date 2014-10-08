@@ -1,5 +1,3 @@
-**Usability req-s**
-
 September 9 - 1 hour
 
 * Meeting with the customer
