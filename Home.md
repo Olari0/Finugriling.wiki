@@ -8,7 +8,7 @@
 
 [Non-functional requirements](https://github.com/Olari0/Finugriling/wiki/Non-functional-requirements)
 
-[Communication with the customer]
+[Communication with the customer](https://github.com/Olari0/Finugriling/wiki/Communication-with-the-customer)
 
 
 
