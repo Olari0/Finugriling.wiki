@@ -1,5 +1,7 @@
 [Project proposal](https://courses.cs.ut.ee/MTAT.03.138/2014_fall/uploads/Main/soomeugribibliograafiaprojekt.pdf)
 
+[Test environment](http://finugriling.talv.eu/)
+
 [Project plan](https://github.com/Olari0/Finugriling/wiki/Project-plan)
 
 [Functional requirements](https://github.com/Olari0/Finugriling/wiki/Functional-requirements)
