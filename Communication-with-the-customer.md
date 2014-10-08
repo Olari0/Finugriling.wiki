@@ -1,4 +1,4 @@
-**September** 9 - 1 hour
+**September 9** - 1 hour
 
 * Meeting with the customer
 * Customer introduces the idea
