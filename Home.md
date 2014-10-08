@@ -10,5 +10,7 @@
 
 [Communication with the customer](https://github.com/Olari0/Finugriling/wiki/Communication-with-the-customer)
 
+[Release notes] (https://github.com/Olari0/Finugriling/wiki/Release-notes)
+
 
 
