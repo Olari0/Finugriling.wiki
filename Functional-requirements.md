@@ -15,7 +15,7 @@ The completed solution would be one database that would have the following:
 * Ability to add references. [Issue](https://github.com/Olari0/Finugriling/issues/6) [Use case] (https://docs.google.com/document/d/1vq4acCyAZvr9JePcJinkQ289HZDcBvchWeZ2K-0kwbg/edit?usp=sharing)
 * Ability to import reference. [Issue](https://github.com/Olari0/Finugriling/issues/6) [Use case] (https://docs.google.com/document/d/13G4imoxgkJFjC47jzZ5s9MMYVIhCb5mkxI4diLY7dkw/edit?usp=sharing)
 * Ability to edit, delete references; depending on account access level (explained further down). [Issue](https://github.com/Olari0/Finugriling/issues/6) [Use case] (https://docs.google.com/document/d/1gkbbo0hw-tTyb8mikPurhLP0qQF4pQQmlxwrFo4t2jI/edit?usp=sharing)
-* Ability to export references; depending on account access level (explained further down). [Issue](https://github.com/Olari0/Finugriling/issues/6) [Use case] ()
+* Ability to export references; depending on account access level (explained further down). [Issue](https://github.com/Olari0/Finugriling/issues/6) [Use case] (https://docs.google.com/document/d/1E-rL1j6Ufh7cftJu4jzMevlTVpaHF3DIjvp9OJ-GluI/edit?usp=sharing)
 * Options to import references in RIS. [Issue](https://github.com/Olari0/Finugriling/issues/9) [Use case] (https://docs.google.com/document/d/13G4imoxgkJFjC47jzZ5s9MMYVIhCb5mkxI4diLY7dkw/edit?usp=sharing)
 * Options to import references in BibTex formats. [Issue](https://github.com/Olari0/Finugriling/issues/11) [Use case] (https://docs.google.com/document/d/13G4imoxgkJFjC47jzZ5s9MMYVIhCb5mkxI4diLY7dkw/edit?usp=sharing)
 * Front-end user interface available in Estonian & English. [Issue](https://github.com/Olari0/Finugriling/issues/13)
