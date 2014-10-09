@@ -1,9 +1,9 @@
 # System Requirements
 
-OS - Windows, Mac OS X, Linux, BSD or Unix
+* OS - Windows, Mac OS X, Linux, BSD or Unix
 
-PHP - 
+* PHP - 
 
-Web Server - 
+* Web Server - 
 
-Database Server - 
+* Database Server - 
