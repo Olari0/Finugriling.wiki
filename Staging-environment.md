@@ -1,6 +1,6 @@
 http://finugriling.talv.eu/
 
-Admin kasutaja:
+**Admin kasutaja**
 
 Kasutajanimi: user@refbase.net
 
