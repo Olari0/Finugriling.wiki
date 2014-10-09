@@ -40,9 +40,9 @@ Use skype/facebook chat to discuss items inside the group.
 
 3rd iteration
 
-*Front-end UI available in English and Estonian
+* Front-end UI available in English and Estonian
 * Working Bibtex import
 
 4th iteration
-*Add ability to bookmark references, saved seperately per user
-*Front-end works without issues on all modern browsers
+* Add ability to bookmark references, saved seperately per user
+* Front-end works without issues on all modern browsers
