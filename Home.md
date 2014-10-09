@@ -15,5 +15,5 @@
 
 [Staging environment](https://github.com/Olari0/Finugriling/wiki/Staging-environment)
 
-[Use cases] (https://github.com/Olari0/Finugriling/wiki/Use-cases)
+
 
