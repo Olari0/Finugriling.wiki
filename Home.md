@@ -14,5 +14,7 @@
 
 [Release notes] (https://github.com/Olari0/Finugriling/wiki/Release-notes)
 
+[Staging environment] (https://github.com/Olari0/Finugriling/wiki/Staging-environment)
+
 
 
