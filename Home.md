@@ -9,7 +9,7 @@
 
 [Communication with the customer](https://github.com/Olari0/Finugriling/wiki/Communication-with-the-customer)
 
-[UI mockup](https://github.com/Olari0/Finugriling/wiki/UI-wireframes-mockup)
+[UI mockup](https://github.com/Olari0/Finugriling/wiki/UI-mockup)
 
 [Release notes] (https://github.com/Olari0/Finugriling/wiki/Release-notes)
 
