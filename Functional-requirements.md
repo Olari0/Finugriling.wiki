@@ -19,7 +19,7 @@ The completed solution would be one database that would have the following:
 * Front-end user interface available in Estonian & English. [Issue](https://github.com/Olari0/Finugriling/issues/13)
 * Options to export references in RIS. [Issue](https://github.com/Olari0/Finugriling/issues/9) [Use case]   (https://docs.google.com/document/d/1E-rL1j6Ufh7cftJu4jzMevlTVpaHF3DIjvp9OJ-GluI/edit?usp=sharing)
 * Options to export references in BibTex formats. [Issue](https://github.com/Olari0/Finugriling/issues/11) [Use case]   (https://docs.google.com/document/d/1E-rL1j6Ufh7cftJu4jzMevlTVpaHF3DIjvp9OJ-GluI/edit?usp=sharing)
-* Ability to bookmark references by all accounts, each account has their own bookmarks [Issue](https://github.com/Olari0/Finugriling/issues/14) [Use case]   ()
+* Ability to bookmark references by all accounts, each account has their own bookmarks [Issue](https://github.com/Olari0/Finugriling/issues/14) [Use case]   (https://docs.google.com/document/d/13fVccUNAAz9T72pQADWYnDl8bRWJFnvUPGcgNnFZhw8/edit?usp=sharing)
 * Different levels of users should have different access rights to information and functionality:
 Admins can delete/add/edit users and references.
 Regular accounts can only add references. [Issue](https://github.com/Olari0/Finugriling/issues/5)
