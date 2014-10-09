@@ -1,1 +1,9 @@
-**Version 1**
+# Version 0.1 - 2nd iteration
+
+Implemented:
+
+    Basic functions:
+* Account system: Can create users, admin can edit/delete/create users
+* Basic search and advanced search
+* Importing references - Supported formats:Copac, CSA, Endnote/Refer/BibIX, ISI, Medline, XML, Ovid, PubMed, RIS, SciFinder
+* Exporting references - Supported formats: Endnote/Refer/BibIX, ISI, Medline, RIS
