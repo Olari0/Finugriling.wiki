@@ -15,5 +15,7 @@
 
 [Staging environment](https://github.com/Olari0/Finugriling/wiki/Staging-environment)
 
+[Build process](https://github.com/Olari0/Finugriling/wiki/Build-process)
+
 
 
