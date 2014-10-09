@@ -28,12 +28,21 @@ Use skype/facebook chat to discuss items inside the group.
 * Roles in the group have been divided
 * It is clear if we will try to repair the existing system (Aigaion) or not
 * If Aigaion system will not be used then it will be clear what alternative approach will be used
-* Set up the new/current system so all team members can access and edit it
+* Set up the newsystem so all team members can access and edit it
 
 
 2nd iteration
 
 * Implemented architecture for easier webapp translation
-* Working Bibtex import
 * Working user management system
 * Basic search implemented
+
+
+3rd iteration
+
+*Front-end UI available in English and Estonian
+* Working Bibtex import
+
+4th iteration
+*Add ability to bookmark references, saved seperately per user
+*Front-end works without issues on all modern browsers
