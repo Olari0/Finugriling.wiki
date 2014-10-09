@@ -12,14 +12,15 @@ The completed solution would be one database that would have the following:
 
 * Ability to identify the user. Users have to have an ability to create an account and log in. [Issue](https://github.com/Olari0/Finugriling/issues/5) [Use case](https://docs.google.com/document/d/1vq4acCyAZvr9JePcJinkQ289HZDcBvchWeZ2K-0kwbg/)
 * Ability to use basic and advanced search options to browse the entries. [Issue](https://github.com/Olari0/Finugriling/issues/7) [Use case](https://docs.google.com/document/d/1JuPhN3oSa_d-SUlTOM25YHH4pgnrhLWt0-YSJECPc7A/)
-* Ability to edit, delete, import, export references; depending on account access level. [Issue](https://github.com/Olari0/Finugriling/issues/6)
+* Ability to edit, delete, import, export references; depending on account access level (explained further down). [Issue](https://github.com/Olari0/Finugriling/issues/6)
 * Options to import/export references in RIS. [Issue](https://github.com/Olari0/Finugriling/issues/9)
 * Options to import/export references in BibTex formats. [Issue](https://github.com/Olari0/Finugriling/issues/11)
 * Front-end user interface available in Estonian & English. [Issue](https://github.com/Olari0/Finugriling/issues/13)
 * Ability to bookmark references by all accounts, each account has their own bookmarks [Issue](https://github.com/Olari0/Finugriling/issues/14)
 * Different levels of users should have different access rights to information and functionality:
 Admins can delete/add/edit users and references.
-Regular accounts can add references. [Issue](https://github.com/Olari0/Finugriling/issues/5)
+
+Regular accounts can only add references. [Issue](https://github.com/Olari0/Finugriling/issues/5)
 * The application has to be usable with all most commonly used web browsers (IE 10+, Chrome 37+, Firefox 32+) 
 * System supports UTF-8 because cyrillic symbols are also used by the system.
 * Use MySql for database management.
