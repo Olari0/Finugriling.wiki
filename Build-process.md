@@ -9,7 +9,7 @@
 * Database Server - MySQL 5.5
 
 
-# Build
+# Deployment
 
 Installation is quite easy.
 
@@ -24,3 +24,5 @@ Installation is quite easy.
 5) Update database configuration in db.inc.php
 
 6) Installation is complete.
+
+** For detailed instructions, see the INSTALL file **
