@@ -1,6 +1,6 @@
 **Usability req-s**
 
-• Localisation into Estonian and English.
+• Website is available both in Estonian and English.
 
 **Performance req-s**
 
