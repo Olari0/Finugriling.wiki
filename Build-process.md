@@ -2,8 +2,8 @@
 
 * OS - Windows, Mac OS X, Linux, BSD or Unix
 
-* PHP - 
+* PHP - 5.3 or above
 
-* Web Server - 
+* Web Server - Apache 2.2
 
-* Database Server - 
+* Database Server - MySQL 5.5
