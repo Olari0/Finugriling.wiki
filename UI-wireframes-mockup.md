@@ -1,1 +1,1 @@
-Will add mockups here
+Since the reference management system already comes with a basic front-end, the mockups just show added features to screenshots of the base webpage instead of from the ground-up made wireframes:
