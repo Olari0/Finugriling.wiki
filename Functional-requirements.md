@@ -19,7 +19,6 @@ The completed solution would be one database that would have the following:
 * Ability to bookmark references by all accounts, each account has their own bookmarks [Issue](https://github.com/Olari0/Finugriling/issues/14)
 * Different levels of users should have different access rights to information and functionality:
 Admins can delete/add/edit users and references.
-
 Regular accounts can only add references. [Issue](https://github.com/Olari0/Finugriling/issues/5)
 * The application has to be usable with all most commonly used web browsers (IE 10+, Chrome 37+, Firefox 32+) 
 * System supports UTF-8 because cyrillic symbols are also used by the system.
