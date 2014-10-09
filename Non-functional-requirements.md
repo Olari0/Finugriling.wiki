@@ -2,10 +2,6 @@
 
 • Localisation into Estonian and English.
 
-How to test: Let someone who knows these languages very well read through every text string that may be shown to users and make sure they are gramatically correct.
-
-To ensure they are measurable: after the software is finished, all of the text that appears in the program will be exported to a separate location to make it easier to check their correctness.
-
 **Performance req-s**
 
 * Homepage loads in under 2 seconds in 90% of cases
