@@ -1,6 +1,5 @@
 [Project proposal](https://courses.cs.ut.ee/MTAT.03.138/2014_fall/uploads/Main/soomeugribibliograafiaprojekt.pdf)
 
-[Staging environment](http://finugriling.talv.eu/)
 
 [Project plan](https://github.com/Olari0/Finugriling/wiki/Project-plan)
 
@@ -14,4 +13,5 @@
 
 [Release notes] (https://github.com/Olari0/Finugriling/wiki/Release-notes)
 
+[Staging environment](http://finugriling.talv.eu/)
 
