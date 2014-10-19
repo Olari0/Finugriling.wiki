@@ -8,6 +8,8 @@
 
 * Database Server - MySQL 5.5
 
+* PHP + server + MYsql in one on Windows - [Wamp](http://www.wampserver.com/en/)
+
 
 # Deployment
 
@@ -16,8 +18,8 @@ Installation is quite easy.
 1) Clone project from github or download ZIP archive https://github.com/Olari0/Finugriling/archive/master.zip
 
 2) Create new folder(PATH_ON_SERVER) into document root folder. Extract files or clone project to the folder.
-
-3) Open http://SERVER_ADDRESS/PATH_ON_SERVER/install.php and follow the instructions there.
+2a) With WAMP, save the folder in ../WAMP/www so possibly it would look like C:\wamp\www\Finugriling.
+3) Open http://SERVER_ADDRESS/PATH_ON_SERVER/install.php (could be localhost:8080/Finugrilling/install.php) and follow the instructions there.
 
 4) For manual installation, just import install_utf8.sql into your database server.
 
