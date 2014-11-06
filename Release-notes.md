@@ -1,3 +1,16 @@
+# Version 0.2 - 3rd iteration
+
+Implemented:
+
+Basic functions:
+* Automated tests to test import and export functions. Used Selenium.
+* Updated UI
+* In list view reference titles changed to links to reference's details
+* Added Estonian language as an option for users
+* Default language changed to Estonian.
+* Added ability to export references in RIS
+* Added ability to export references in Bibtex
+
 # Version 0.1 - 2nd iteration
 
 Implemented:
