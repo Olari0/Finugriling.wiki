@@ -10,3 +10,10 @@
 * Refbase is going to be used since it meets all the requirements the customer had
 * We present the customer with our progress and current requirements for the project and receive no negative feedback
 
+**October 14** - email
+* We present the customer with our current webapp and receive feedback
+* Receive some requests for UI changes
+* Send text that's required to be translated to client, client sends translations back a couple of days later
+
+**Nov 6** - email
+* We present the customer with our updated webapp
