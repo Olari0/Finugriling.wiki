@@ -17,7 +17,7 @@
 
 [Build process](https://github.com/Olari0/Finugriling/wiki/Build-process)
 
-[Continuous integration] ()
+[Continuous integration] (https://github.com/Olari0/Finugriling/wiki/Continous-integration)
 
 
 
