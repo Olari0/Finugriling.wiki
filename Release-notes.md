@@ -10,6 +10,7 @@ Basic functions:
 * Default language changed to Estonian.
 * Added ability to export references in RIS
 * Added ability to export references in Bibtex
+* Added CI
 
 # Version 0.1 - 2nd iteration
 
