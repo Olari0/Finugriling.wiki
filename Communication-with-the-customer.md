@@ -20,3 +20,4 @@
 
 **Nov 6** - email
 * We present the customer with our updated webapp
+* Receive feedback and some requests for UI changes
