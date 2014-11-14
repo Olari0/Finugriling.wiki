@@ -8,7 +8,7 @@
 
 * Database Server - MySQL 5.5
 
-* PHP + server + MYsql in one on Windows - [Wamp](http://www.wampserver.com/en/)
+* Instead of all of above for windows users:  [Wamp](http://www.wampserver.com/en/)
 
 
 # Deployment
