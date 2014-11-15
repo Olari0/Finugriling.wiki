@@ -22,7 +22,7 @@ Installation is quite easy.
 3) Open http://SERVER_ADDRESS/PATH_ON_SERVER/install.php (could be localhost:8080/Finugrilling/install.php) and follow the instructions there.
 3a) For manual installation, just import install_utf8.sql into your database server.
 
-4) Update database configuration in db.inc.php
+4) Update database configuration in db.inc.php-dist, rename it to "db.inc.php"
 
 Installation is complete.
 
