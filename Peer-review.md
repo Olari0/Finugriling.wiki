@@ -11,7 +11,7 @@ directive('preview', function ($compile) {
 /* ... */
 ```
 
-Some JS minifiers rename variables and dependency injector connot inject compiler service anymore. 
+Some JS minifiers rename variables and dependency injector cannot inject compiler service anymore. 
 Should use:
 
 ```javascript
