@@ -1,7 +1,63 @@
 Peer review for Rapid Prototyping Engine for AngularJS applications
 
 ##Code review
-Pull the code from the source code repository, build it and analyze the source code. List found bugs, design issues, antipatterns, inefficient code, etc.
+####AngularJS
+1) Code is not minification safe. For example: directives.js
+
+```javascript
+/* ... */
+directive('preview', function ($compile) {
+}
+/* ... */
+```
+
+Some JS minifiers rename variables and dependency injector connot inject compiler service anymore. 
+Should use:
+
+```javascript
+/* ... */
+directive('preview', ['$compile', function ($compile) {
+}];
+/* ... */
+```
+
+
+2) components.js
+
+95: `checkField()`. Field is considered invalid only if it's value is empty string. Any value equivalent to boolean false, including "undefined", but excluding 0(number) should be considered invalid.
+		This function should be also refactored into a common service.
+
+286: `weekStart: 0;` Javascript labels should follow a statement and is used in loops. This is most likely a typo of assignment.
+
+3) `$scope.setAlerts()` is duplicated three times. Should create a service or define this method in $rootScope.
+
+4) Copy-paste code. For example the datepicker which starts with faulty label `weekStart: 0;`. Should be refactored into more generic component.
+
+5) uigComponent.js 
+
+41, 43, 44: Semicolon not required after closing bracket.
+
+6) Meaningless variable names should be avoided. Variable name should describe it's contents.
+screen.js: 
+
+```javascript
+/* ... */
+var a = $scope.$parent.selectedScreen = uiScreen.create({ // ....
+```
+
+7) Unused variables and code should be removed. Same example as above.
+
+#### HTML/CSS
+1) Missing element IDs. Labels should point to an element that they are for. `<label for="elementID">` should refer to element ID. For example in components.tpl.html
+
+2) CSS class selector can be used for selecting by class. Attribute selector not needed for this.
+
+app.css: 
+```css
+/* ... */
+table[class="table1"] tr:nth-child(odd) {
+/* ... */
+```
 
 ##Installation test. 
 Installation guide is well detailed and good. Got the application built and working without any major problems. Only tiny error is that the server runs on port 8080 but that might depend on the client's PC.
