@@ -19,5 +19,7 @@
 
 [Continuous integration] (https://github.com/Olari0/Finugriling/wiki/Continous-integration)
 
+[Peer review](https://github.com/Olari0/Finugriling/wiki/Peer-review)
+
 
 
