@@ -12,6 +12,7 @@ npm install
 I got these two warnings at start:
 
 npm WARN package.json angularprototypeengine@0.0.1 no repository field.
+
 npm WARN package.json angularprototypeengine@0.0.1 No README data
 
 but they didn't seem to be effecting the overall process. 
