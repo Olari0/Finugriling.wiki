@@ -62,6 +62,8 @@ table[class="table1"] tr:nth-child(odd) {
 
 
 ##Installation test. 
+Used the guide from here: https://github.com/a71993/AngularProtoypeEngine/wiki/Startup-guide-%28updated%29
+
 Installation guide is well detailed and good. Got the application built and working without any major problems. Only tiny error is that the server runs on port 8080 but that might depend on the client's PC.
 
 During the install process when doing: Go to protoAngular folder in command line and execute:
