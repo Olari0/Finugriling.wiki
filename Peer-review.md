@@ -88,11 +88,7 @@ The basic necessary features that were in scope for iteration 3 are implemented 
 
 UIG components can be loaded and seen from the database. No ability to add or save them, even though that was in scope for iteration 3.
 
-Non functional requirements are fulfilled except for possibly the Usability one - "Learning how to create prototype with this application should not take more than an hour for analysts with basic HTML(with Angular syntax) skills.". Webapp isn't intuitive enough and could be better designed, for example differentiating the "New componenent" buttons from already existing components to reduce confusion.
-
-New component - Edit data - doesn't do anything, can't choose any fields.
-
-There is a bug on the tables example code. The column title for th
+Non functional requirements are fulfilled except for possibly the Usability one - "Learning how to create prototype with this application should not take more than an hour for analysts with basic HTML(with Angular syntax) skills.". Webapp isn't intuitive enough and could be better designed, for example differentiating the "New componenent" buttons from already existing components to reduce confusion. Textboxes for component editings are too small. Component page requires a lot of vertical scrolling back and forth making the editing not very pleasant.
 
 New component - Edit data - doesn't do anything, can't choose any fields.
 
