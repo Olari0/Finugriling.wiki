@@ -82,7 +82,9 @@ No guide for Linux installation.
 No _\bin_ folder that guide is pointing to.
 
 ##Acceptance test. 
-The basic necessary features that were in scope for iteration 3 are implemented - Ability to create screens, components etc and save them and retrieve them from database.
+The basic necessary features that were in scope for iteration 3 are implemented - Ability to create screens, components etc and save them and retrieve them from database. 
+
+UIG components can be loaded and seen from the database. No ability to add or save them, even though that was in scope for iteration 3.
 
 New component - Edit data - doesn't do anything, can't choose any fields.
 
