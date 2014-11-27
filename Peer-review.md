@@ -59,6 +59,8 @@ table[class="table1"] tr:nth-child(odd) {
 /* ... */
 ```
 
+New component - Edit data - doesn't do anything, can't choose any fields.
+
 ##Installation test. 
 Installation guide is well detailed and good. Got the application built and working without any major problems. Only tiny error is that the server runs on port 8080 but that might depend on the client's PC.
 
