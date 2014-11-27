@@ -82,7 +82,17 @@ No guide for Linux installation.
 ##Acceptance test. 
 The basic necessary features that were in scope for iteration 3 are implemented - Ability to create screens, components etc and save them and retrieve them from database. 
 
+
+##Acceptance test. 
+The basic necessary features that were in scope for iteration 3 are implemented - Ability to create screens, components etc and save them and retrieve them from database. 
+
 UIG components can be loaded and seen from the database. No ability to add or save them, even though that was in scope for iteration 3.
+
+Non functional requirements are fulfilled except for possibly the Usability one - "Learning how to create prototype with this application should not take more than an hour for analysts with basic HTML(with Angular syntax) skills.". Webapp isn't intuitive enough and could be better designed, for example differentiating the "New componenent" buttons from already existing components to reduce confusion.
+
+New component - Edit data - doesn't do anything, can't choose any fields.
+
+There is a bug on the tables example code. The column title for th
 
 New component - Edit data - doesn't do anything, can't choose any fields.
 
