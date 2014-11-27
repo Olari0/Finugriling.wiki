@@ -79,3 +79,5 @@ No _\bin_ folder that guide is pointing to.
 
 ##Acceptance test. 
 Taking requirements into account, go through the functionality of the application and verify whether it corresponds to the requirements. Make sure what features are supposed to work in the version you are conducting tests upon, you might need to communicate with the reviewed team for this. 
+
+There is a bug on the tables example code. The column title for the Office sorting overlaps with other text. 
