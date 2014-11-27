@@ -79,9 +79,6 @@ but they didn't seem to be effecting the overall process.
 
 No guide for Linux installation.
 
-##Acceptance test. 
-The basic necessary features that were in scope for iteration 3 are implemented - Ability to create screens, components etc and save them and retrieve them from database. 
-
 
 ##Acceptance test. 
 The basic necessary features that were in scope for iteration 3 are implemented - Ability to create screens, components etc and save them and retrieve them from database. 
