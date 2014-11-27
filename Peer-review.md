@@ -24,7 +24,7 @@ directive('preview', ['$compile', function ($compile) {
 
 2) components.js
 
-95: `checkField()`. Field is considered invalid only if it's value is empty string. Any value equivalent to boolean false, including "undefined", but excluding 0(number) should be considered invalid.
+95: `checkField()`. Field is considered invalid only if its value is empty string. Any value equivalent to boolean false, including "undefined", but excluding 0(number) should be considered invalid.
 		This function should be also refactored into a common service.
 
 286: `weekStart: 0;` Javascript labels should follow a statement and is used in loops. This is most likely a typo of assignment.
