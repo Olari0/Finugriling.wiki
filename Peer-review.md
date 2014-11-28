@@ -92,3 +92,7 @@ New component - Edit data - doesn't do anything, can't choose any fields.
 There is a bug on the tables example code. The column title for the Office sorting overlaps with other text in Mozilla Firefox. 
 
 From the functionality description you get the impression that when you add a new item you should be able to simply import any existing widget/building block. So far it seems you can only do it by finding the code itself and copy/pasting it manually. 
+
+When saving a new component then you stay on the new components page, but since the new components page isn't reflected in the web address (via adding the components name after saving) then on refresh you get taken back to the default components page.
+
+When pressing back on the browser you get taken back to one of the new project views but the save button disappears. Also it doesn't seem to be consistent on to which new view it takes you.
