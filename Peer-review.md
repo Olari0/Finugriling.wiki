@@ -89,4 +89,4 @@ Non functional requirements are fulfilled except for possibly the Usability one 
 
 New component - Edit data - doesn't do anything, can't choose any fields.
 
-There is a bug on the tables example code. The column title for the Office sorting overlaps with other text. 
+There is a bug on the tables example code. The column title for the Office sorting overlaps with other text in Mozilla Firefox. 
