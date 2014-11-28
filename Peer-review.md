@@ -90,3 +90,5 @@ Non functional requirements are fulfilled except for possibly the Usability one 
 New component - Edit data - doesn't do anything, can't choose any fields.
 
 There is a bug on the tables example code. The column title for the Office sorting overlaps with other text in Mozilla Firefox. 
+
+From the functionality description you get the impression that when you add a new item you should be able to simply import any existing widget/building block. So far it seems you can only do it by finding the code itself and copy/pasting it manually. 
