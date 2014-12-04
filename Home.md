@@ -21,5 +21,6 @@
 
 [Peer review](https://github.com/Olari0/Finugriling/wiki/Peer-review)
 
+[Response to peer review](https://github.com/Olari0/Finugriling/wiki/Response-to-peer-review)
 
 
