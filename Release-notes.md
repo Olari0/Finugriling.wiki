@@ -1,3 +1,10 @@
+# Version 0.3 - 4thiteration
+
+Implemented:
+
+Basic functions:
+* 
+
 # Version 0.2 - 3rd iteration
 
 Implemented:
