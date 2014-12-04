@@ -1,4 +1,9 @@
 ###Verify performance requirements
+Compatibility with various browsers:
+
+We used www.browserstack.com to test compatibility with various browsers. Here are the results: 
+
+http://www.browserstack.com/screenshots/1651d208b8989f392c1d9c267257939577a6a794
 
 ###Verify usability requirements
 
