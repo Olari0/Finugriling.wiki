@@ -7,6 +7,10 @@ http://www.browserstack.com/screenshots/1651d208b8989f392c1d9c267257939577a6a794
 
 The web site is compatible with all the latest browsers. 
 
+Tested the website speed with pingdom.com 
+
+The results were: 
+http://speedy.sh/wSJH6/page-speed.PNG
 ###Verify usability requirements
 
 
