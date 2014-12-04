@@ -1,4 +1,4 @@
-**September 9** - 1 hour
+**September 9** - 1 hour meeting with customer
 
 * Meeting with the customer
 * Customer introduces the idea
@@ -25,7 +25,7 @@
 **Dec 3** - email
 * We asked access to UT server to put up our project there. Purpose is to be able to test how refbase handles huge amounts of data. Also agreed on meeting face to face on Dec 4th.
 
-**Dec 4** - meeting with custmoer
+**Dec 4** - 40 minute meeting with customer
 * Went over UI related concerns the customer had
 * Discussed on how to best set up the environment in the UT server
 * Demonstrated current functionality to the customer
