@@ -10,7 +10,10 @@ The web site is compatible with all the latest browsers.
 Tested the website speed with pingdom.com 
 
 The results were: 
-http://speedy.sh/wSJH6/page-speed.PNG
+http://imgur.com/2rdS5j2
+
+As can be seen the site is opened in less than 2 seconds. 
+
 ###Verify usability requirements
 
 
