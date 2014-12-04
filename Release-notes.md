@@ -8,6 +8,7 @@ Basic functions:
 * Changed thesis multi select option to yes/no so it would be compatible with the old Aigaion system
 * Made it so that first names aren't shown only as initials but fully
 * Fixed several localization related typos for all languages.
+* Fixed several smaller bugs and usability issues
 
 # Version 0.2 - 3rd iteration
 
