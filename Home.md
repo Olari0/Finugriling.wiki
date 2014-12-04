@@ -7,13 +7,12 @@
 
 [Non-functional requirements](https://github.com/Olari0/Finugriling/wiki/Non-functional-requirements)
 
-[Verifying non-functional requirements] (https://github.com/Olari0/Finugriling/wiki/Verifying-non-functional-requirements)
 
 [Communication with the customer](https://github.com/Olari0/Finugriling/wiki/Communication-with-the-customer)
 
 [UI mockup](https://github.com/Olari0/Finugriling/wiki/UI-mockup)
 
-[Release notes] (https://github.com/Olari0/Finugriling/wiki/Release-notes)
+
 
 [Staging environment](https://github.com/Olari0/Finugriling/wiki/Staging-environment)
 
@@ -23,6 +22,8 @@
 
 [Peer review](https://github.com/Olari0/Finugriling/wiki/Peer-review)
 
+[Release notes] (https://github.com/Olari0/Finugriling/wiki/Release-notes)
+### Added for 4th iteration 
 [Response to peer review](https://github.com/Olari0/Finugriling/wiki/Response-to-peer-review)
 
-
+[Verifying non-functional requirements] (https://github.com/Olari0/Finugriling/wiki/Verifying-non-functional-requirements)
