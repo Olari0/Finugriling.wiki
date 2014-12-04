@@ -5,11 +5,11 @@
 
 We asked five end users to do the following 5 use cases:
 
-Use case 1: Add a new citation. We provided them with a test user account for it. 
-Use case 2: Use simple search to find the citation you added. 
-Use case 3: Use Advanced search to find the citation you added.  
-Use case 4: Save the citation with .pdf.
-Use case 5: Export the citation to Excel/Openoffice (.odf formaat)
+* Use case 1: Add a new citation. We provided them with a test user account for it. 
+* Use case 2: Use simple search to find the citation you added. 
+* Use case 3: Use Advanced search to find the citation you added.  
+* Use case 4: Save the citation with .pdf.
+* Use case 5: Export the citation to Excel/Openoffice (.odf formaat)
 
 Users need to have adobe reader for use case 4 and excel/openoffice for use case 5. If they don't have them then they need to let us know and then they can skip those use cases. 
 
