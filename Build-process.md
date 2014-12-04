@@ -13,7 +13,7 @@
 
 # Deployment
 
-Installation is quite easy.
+Installation is quite easy. Requires admin rights for windows and mysql user.
 
 1) Clone project from github or download ZIP archive https://github.com/Olari0/Finugriling/archive/master.zip
 
