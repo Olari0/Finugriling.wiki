@@ -3,7 +3,11 @@
 Implemented:
 
 Basic functions:
-* 
+* Updated UI according to customer requests
+* Restored ability to export to RIS
+* Changed thesis multi select option to yes/no so it would be compatible with the old Aigaion system
+* Made it so that first names aren't shown only as initials but fully
+* Fixed several localization related typos for all languages.
 
 # Version 0.2 - 3rd iteration
 
