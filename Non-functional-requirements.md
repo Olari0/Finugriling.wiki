@@ -27,4 +27,4 @@ Technologies:
 * Version control: Git
 * Version control hosting: GitHub
 * Server software: Apache2
-* Front-End: HTML 5, CSS3, Javascript, Jquery
+* Front-End: HTML, CSS3, Javascript, Jquery
