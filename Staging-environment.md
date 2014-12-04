@@ -1,7 +1,7 @@
 http://finugriling.talv.eu/
 
-**Admin kasutaja**
+**Admin user**
 
-Kasutajanimi: user@refbase.net
+Username: user@refbase.net
 
-Parool: start
+Password: start
