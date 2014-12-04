@@ -28,7 +28,7 @@ Use skype/facebook chat to discuss items inside the group.
 * Roles in the group have been divided
 * It is clear if we will try to repair the existing system (Aigaion) or not
 * If Aigaion system will not be used then it will be clear what alternative approach will be used
-* Set up the newsystem so all team members can access and edit it
+* Set up the new system so all team members can access and edit it
 
 
 2nd iteration
@@ -37,12 +37,18 @@ Use skype/facebook chat to discuss items inside the group.
 * Working user management system
 * Basic search implemented
 
-
 3rd iteration
 
-* Front-end UI available in English and Estonian
+* Front-end UI available in English and Estonian (only available for users that have an account and can change language) For anonymous users default language is Estonian. 
 * Working Bibtex import
+* Have a working CI in place
 
 4th iteration
-* Add ability to bookmark references, saved seperately per user
 * Front-end works without issues on all modern browsers
+* Fix bugs found in previous iterations
+* Make changes to the UI according to customer requests
+* Smooth out the source data to match the new report system of refbase compared to the old Aigaion
+* Write a response to the peer review
+* Install refbase to UT server
+* Export reference in RIS/Bibtex
+* Make it so that front-end UI language can be changed by anonymous users as well
