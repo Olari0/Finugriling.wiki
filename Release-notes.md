@@ -1,4 +1,4 @@
-# Version 0.3 - 4thiteration
+# Version 0.3 - 4th iteration
 
 Implemented:
 
