@@ -10,6 +10,8 @@ Optimized according to page speed recommendations to increase the score.
 
 Refbase's built-in language support only allows language select for all non-logged in users, so individual non logged in users sadly can't change it and it's pretty much impossible to add.
 
+Changed the HTML specification in the requirements.
+
 ### Code review response
 
 For CSS the Foundation front-end framework is used, so trying to change it would lead to more errors and the current ones are very minor and as much of the result of the validator not being able to parse it well.
