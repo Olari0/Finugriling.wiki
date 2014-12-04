@@ -23,7 +23,8 @@
 [Peer review](https://github.com/Olari0/Finugriling/wiki/Peer-review)
 
 [Release notes] (https://github.com/Olari0/Finugriling/wiki/Release-notes)
-### Added for 4th iteration 
+
+### Added for 4th iteration:
 [Response to peer review](https://github.com/Olari0/Finugriling/wiki/Response-to-peer-review)
 
 [Verifying non-functional requirements] (https://github.com/Olari0/Finugriling/wiki/Verifying-non-functional-requirements)
