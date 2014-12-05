@@ -14,6 +14,11 @@ http://imgur.com/2rdS5j2
 
 As can be seen the site is opened in less than 2 seconds. 
 
+For stress testing we used Loadimpact. The results are:
+http://loadimpact.com/test/view/1875340
+
+There were 0 failed requests and page loading speed stayed the same as the number of clients ramped up. Since the average loading time exceeded the one we set in our non functional requirements, the server does not meet functional requirements and the system requires further optimization.
+
 ###Verify usability requirements
 
 
