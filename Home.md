@@ -20,11 +20,13 @@
 
 [Continuous integration] (https://github.com/Olari0/Finugriling/wiki/Continous-integration)
 
-[Peer review](https://github.com/Olari0/Finugriling/wiki/Peer-review)
-
 [Release notes] (https://github.com/Olari0/Finugriling/wiki/Release-notes)
 
 ### Added for 4th iteration:
+[Peer review](https://github.com/Olari0/Finugriling/wiki/Peer-review)
+
 [Response to peer review](https://github.com/Olari0/Finugriling/wiki/Response-to-peer-review)
 
 [Verifying non-functional requirements] (https://github.com/Olari0/Finugriling/wiki/Verifying-non-functional-requirements)
+
+[Project summary] (https://github.com/Olari0/Finugriling/wiki/Project-summary)
