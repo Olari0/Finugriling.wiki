@@ -3,6 +3,7 @@
 In the course "Tarkvaraprojekt" our team took the project Bibliography of Finno-Ugric Linguistics. At first we had to figure out if the previous version the customer is using can be fixed or whether we have to find another freeware reference management software to use for our purpose. In the last three months several of our team members got a first time experience with customer interaction and how to build a project from scratch to the end. 
 
 ###What did we build?
+A reference management database to help manage references. 
 
 ###What went well?
 
