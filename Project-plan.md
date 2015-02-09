@@ -2,7 +2,7 @@
 * Olari Koppel - project manager, tester, administrative tasks (github wiki) 
 * Tormi Talv - Back end
 * Tauri Sauman - Back end
-* Silver Mazko - Front end
+* Silver M - Front end
 
 ### Communication means:
 
